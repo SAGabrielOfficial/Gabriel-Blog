@@ -65,6 +65,8 @@ a.botao1:hover {
     display: flex;
     flex-direction: column;
     color:white;
+    padding: 0;
+    margin: 0;
 }
 
 
@@ -82,13 +84,13 @@ footer {
     color:white;
     background-color:rgb(181, 84, 5);
     width: 100%;
-    
 }
 
 .links {
     display: flex;
     gap: 10px;
     text-align: center;
+    margin: 10px;
 }
 
 a.sobre1 {
