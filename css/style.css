@@ -3,27 +3,29 @@
 
 /* Cabeçalho */
 
-#header {
+.header {
     text-align: center;
-    background-color: black;
+    background-color: green;
     color: white;
 }
 
 
 
 
-#body {
-    background-color: gray;
-}
-
-#nav {
-    background-color:gray;
+.body {
     
 }
 
 
+
 /* Navegação */
 
+.nav {
+    background-color: rgb(2, 157, 2);
+    
+}
+
+/* Botões */
 
 a.botao1 {
     text-decoration: none;
@@ -36,7 +38,7 @@ a.botao1 {
 }
 
 a.botao1:hover {
-    background-color:green;
+    background-color:rgb(19, 198, 19);
     color:white;
     border-color:white;
 }
@@ -46,7 +48,7 @@ a.botao1:hover {
 
 #feed {
     text-align: center;
-    background-color: black;
+    background-color: green;
     color: white;
 }
 
@@ -57,20 +59,14 @@ a.botao1:hover {
 
 /* Sessão do Corpo da Página*/
 
-#body {
-    background-color: gray;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
-
 .body {
-    background-color: gray;
+    background-color: rgb(2, 157, 2);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
     color:white;
 }
+
 
 
 /* Sessão de Rodapé */
@@ -84,7 +80,8 @@ footer {
     margin-top: auto;
     text-align: center;
     color:white;
-    background-color:black;
+    background-color:rgb(181, 84, 5);
+    width: 100%;
 }
 
 
@@ -97,10 +94,3 @@ footer {
 
 
 
-/* (( Página Changelogs )) */
-/* Cabeçalho */
-
-.header {
-    text-align: center;
-    Background-color:black;
-}
