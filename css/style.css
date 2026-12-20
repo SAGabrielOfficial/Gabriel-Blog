@@ -48,24 +48,20 @@ a.botao1:hover {
 
 
 .artigo1 {
-    background-color:rgb(11, 108, 11);
-    width:325px;
-    text-align:left;
-    padding:3px;
-    padding-left:3%;
-    padding-right:3%;
-    
+  width:100%;
+  max-width:600px;
+  box-sizing:border-box;
+  background-color:rgb(11, 108, 11);
+  text-align:left;
+  padding:12px; /* cria a borda externa automática em volta do artigo2 */
 }
 
 .artigo2 {
-    text-align:left;
-    width:285px;
-    background-color:rgb(7, 121, 7);
-    margin:10px;
-    padding-bottom:5px;
-    padding-top:3px;
-    padding-left:3%;
-    padding-right:3%;
+  width:100%; /* ou 92%, se quiser recuo extra nas laterais */
+  box-sizing:border-box;
+  background-color:rgb(7, 121, 7);
+  margin:10px auto 0;
+  padding:10px 12px;
 }
 
 /* Sessão do Corpo da Página*/
