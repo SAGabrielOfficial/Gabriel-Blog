@@ -49,20 +49,24 @@ a.botao1:hover {
    text-align:center;
 }
 
-.post {
-    background-color:rgb(4, 110, 4);
-    margin-right:12px;
-    margin-left:12px;
-    padding:6px;
+.artigo1 {
+    background-color:rgb(11, 108, 11);
+    width:auto;
+    text-align:left;
+    padding:3px;
+    padding-left:3%;
+    
 }
 
-.poster {
-    background:rgb(4, 110, 4);
-    margin-right:12px;
-    margin-left:12px;
-    padding:6px;
-    border:2px;
-    border-top-width:70px;
+.artigo2 {
+    text-align:left;
+    width:282px;
+    background-color:rgb(7, 121, 7);
+    margin:10px;
+    padding-bottom:5px;
+    padding-top:3px;
+    padding-left:3%;
+    padding-right:3%;
 }
 
 /* Sessão do Corpo da Página*/
@@ -75,6 +79,7 @@ a.botao1:hover {
     color:white;
     padding: 0;
     margin: 10px;
+    
 }
 
 
