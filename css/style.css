@@ -45,22 +45,21 @@ a.botao1:hover {
     color: white;
 }
 
-.feedline {
-   text-align:center;
-}
+
 
 .artigo1 {
     background-color:rgb(11, 108, 11);
-    width:auto;
+    width:325px;
     text-align:left;
     padding:3px;
     padding-left:3%;
+    padding-right:3%;
     
 }
 
 .artigo2 {
     text-align:left;
-    width:282px;
+    width:285px;
     background-color:rgb(7, 121, 7);
     margin:10px;
     padding-bottom:5px;
