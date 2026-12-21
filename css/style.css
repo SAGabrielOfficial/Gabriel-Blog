@@ -5,7 +5,7 @@
 
 .header {
     text-align: center;
-    background-color: green;
+    background-color:rgb(68, 68, 68);
     color: white;
 }
 
@@ -14,7 +14,7 @@
 /* Navegação */
 
 .nav {
-    background-color: rgb(2, 157, 2);
+    background-color:rgb(55, 55, 55);
     
 }
 
@@ -31,7 +31,7 @@ a.botao1 {
 }
 
 a.botao1:hover {
-    background-color:rgb(19, 198, 19);
+    background-color:rgb(14, 135, 5);
     color:white;
     border-color:white;
 }
@@ -41,7 +41,7 @@ a.botao1:hover {
 
 #feed {
     text-align: center;
-    background-color: green;
+    background-color: rgb(45, 45, 45);
     color: white;
 }
 
@@ -51,7 +51,7 @@ a.botao1:hover {
   width:100%;
   max-width:600px;
   box-sizing:border-box;
-  background-color:rgb(11, 108, 11);
+  background-color:rgb(23, 23, 23);
   text-align:left;
   padding:12px; /* cria a borda externa automática em volta do artigo2 */
   display: flex;
@@ -62,7 +62,7 @@ a.botao1:hover {
 .artigo2 {
   width:100%; /* ou 92%, se quiser recuo extra nas laterais */
   box-sizing:border-box;
-  background-color:rgb(7, 121, 7);
+  background-color:rgb(62, 62, 62);
   margin:10px auto 0;
   padding:10px 12px;
   display: flex;
@@ -72,11 +72,12 @@ a.botao1:hover {
 
 .data {
     text-align:center;
-    background-color:rgb(221, 221, 221);
+    background-color:rgb(23, 23, 23);
     display: flex;
     flex-direction: column;
-    color:black;
-    border-radius:10px;
+    color:white;
+    border:2px;
+    border-color:white;
     max-width:100px;
     width:100px auto 0;
 }
@@ -84,7 +85,7 @@ a.botao1:hover {
 /* Sessão do Corpo da Página*/
 
 .body {
-    background-color: rgb(2, 157, 2);
+    background-color:rgb(46, 46, 46);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -107,7 +108,7 @@ footer {
     margin-top: auto;
     text-align: center;
     color:white;
-    background-color:rgb(181, 84, 5);
+    background-color:rgb(68, 68, 68);
     width: 100%;
 }
 
